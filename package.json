@@ -1,0 +1,15 @@
+{
+  "name": "fintracker",
+  "private": true,
+  "workspaces": [
+    "apps/frontend",
+    "apps/backend"
+  ],
+  "scripts": {
+    "dev:frontend": "npm run dev --workspace @fintracker/frontend",
+    "dev:backend": "npm run dev --workspace @fintracker/backend",
+    "build:frontend": "npm run build --workspace @fintracker/frontend",
+    "build:backend": "npm run build --workspace @fintracker/backend",
+    "lint": "npm run lint --workspace @fintracker/frontend"
+  }
+}
